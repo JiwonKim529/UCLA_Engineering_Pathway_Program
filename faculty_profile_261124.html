@@ -133,12 +133,11 @@
    Blank fields are hidden on the page, so you can fill them in gradually.
    ===================================================================== */
 /* =====================================================================
-   APPLICATION LINK
-   Replace PASTE_GOOGLE_FORM_URL_HERE with your form's link, keeping the
-   quotes, e.g. "https://forms.gle/AbC123xyz". It is used in the intro
-   sentence and in the "Open the Google Form" button.
+   APPLICATION FORM LINK (Qualtrics)
+   To change the link, replace the URL below, keeping the quotes.
+   It is used in the intro sentence and in the "Open the application" button.
    ===================================================================== */
-const GOOGLE_FORM_URL = "https://qualtricsxmbnxkxlc6q.qualtrics.com/jfe/form/SV_bBDVbziXp2oRRmS";
+const APPLICATION_URL = "https://qualtricsxmbnxkxlc6q.qualtrics.com/jfe/form/SV_bBDVbziXp2oRRmS";
 
 const FACULTY = [
   {
@@ -857,13 +856,13 @@ function renderDirectory(){
         <div class="hero-text">
           <p class="eyebrow">Keck–EnCorps Summer Research Experience</p>
           <h1>Meet the faculty hosting teachers in their labs</h1>
-          <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. Respond to <a href="${esc(GOOGLE_FORM_URL)}" target="_blank" rel="noopener">this Google Form</a> to select your top 3 choices.</p>
+          <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. Respond to <a href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">this application form</a> to select your top 3 choices.</p>
         </div>
         <div class="apply" role="region" aria-label="Apply">
           <p class="apply-step">Ready to apply?</p>
           <p class="apply-title">Select your top 3 labs</p>
-          <p class="apply-note">Browse the ${FACULTY.length} profiles below, then submit your choices in the form.</p>
-          <a class="btn btn-primary apply-btn" href="${esc(https://qualtricsxmbnxkxlc6q.qualtrics.com/jfe/form/SV_bBDVbziXp2oRRmS)}" target="_blank" rel="noopener">Open the Google Form ${ICON_EXT}</a>
+          <p class="apply-note">Browse the ${FACULTY.length} profiles below, then submit your choices in the application form.</p>
+          <a class="btn btn-primary apply-btn" href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">Open the application ${ICON_EXT}</a>
         </div>
       </div>
     </div></header>
