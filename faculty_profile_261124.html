@@ -139,6 +139,10 @@
    ===================================================================== */
 const APPLICATION_URL = "https://qualtricsxmbnxkxlc6q.qualtrics.com/jfe/form/SV_bBDVbziXp2oRRmS";
 
+/* DOWNLOADABLE FACULTY PROFILES (Google Drive)
+   To change the link, replace the URL below, keeping the quotes. */
+const DOWNLOAD_URL = "https://drive.google.com/file/d/16EMcnLVrhf2ipxsJ0bDN2y4AxV-Sj5IU/view?usp=sharing";
+
 const FACULTY = [
   {
     "id": "aaron-meyer",
@@ -856,7 +860,7 @@ function renderDirectory(){
         <div class="hero-text">
           <p class="eyebrow">Keck–EnCorps Summer Research Experience</p>
           <h1>Meet the faculty hosting teachers in their labs</h1>
-          <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. Respond to <a href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">this application form</a> to select your top 3 choices.</p>
+          <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. Respond to <a href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">this application form</a> to select your top 3 choices. If needed, you can also <a href="${esc(DOWNLOAD_URL)}" target="_blank" rel="noopener">download the faculty profile information</a> to your computer.</p>
         </div>
         <div class="apply" role="region" aria-label="Apply">
           <p class="apply-step">Ready to apply?</p>
