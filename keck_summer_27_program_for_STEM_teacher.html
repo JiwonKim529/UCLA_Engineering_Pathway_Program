@@ -30,12 +30,17 @@
     background:radial-gradient(circle,rgba(200,131,43,.35),rgba(200,131,43,0) 70%)}
   .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#f3c98c;font-weight:600;margin:0 0 10px}
   header.site h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.4vw,46px);line-height:1.12;margin:0 0 14px;max-width:760px}
-  header.site p.lede{margin:0;max-width:640px;color:#d9e2ef;font-size:17px}
+  header.site p.lede{margin:0;max-width:none;color:#d9e2ef;font-size:17px}
   header.site p.lede a{color:#f3c98c;font-weight:600;text-underline-offset:3px}
   header.site p.lede a:hover{color:#fff}
-  .hero{display:flex;justify-content:space-between;align-items:flex-start;gap:56px;position:relative;z-index:1}
+  .hero{display:flex;flex-direction:column;gap:28px;position:relative;z-index:1}
+  .hero-boxes{display:flex;gap:20px;align-items:stretch}
+  .hero-boxes .apply{margin-top:0}
+  .hero-boxes .timeline{flex:1 1 auto}
+  .hero-boxes .apply:not(.timeline){display:flex;flex-direction:column}
+  .hero-boxes .apply-btn{margin-top:auto}
   .hero-text{flex:1 1 auto;min-width:0}
-  .apply.timeline{margin-top:28px;max-width:640px}
+  .apply.timeline{margin-top:0}
   .timeline-list{columns:2;column-gap:32px}
   .timeline-list li{break-inside:avoid}
   .timeline-list{margin:0;padding-left:18px;color:#d9e2ef;font-size:14.5px;line-height:1.5}
@@ -50,10 +55,9 @@
   .apply-note{margin:0 0 18px;font-size:14.5px;color:#d9e2ef;line-height:1.5}
   .apply-btn{width:100%;justify-content:center}
   @media (max-width:900px){
-    .hero{flex-direction:column;gap:28px}
-    .apply{flex-basis:auto;width:100%;max-width:560px}
+    .hero-boxes{flex-direction:column}
+    .hero-boxes .apply{flex-basis:auto;width:100%}
     .timeline-list{columns:1}
-    .apply.timeline{max-width:560px}
   }
 
   /* Toolbar */
@@ -871,6 +875,8 @@ function renderDirectory(){
           <p class="eyebrow">Keck–EnCorps Summer Research Experience</p>
           <h1>Meet the faculty hosting teachers in their labs</h1>
           <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. If needed, you can also <a href="${esc(DOWNLOAD_URL)}" target="_blank" rel="noopener">download the faculty profile information</a> to your computer.</p>
+        </div>
+        <div class="hero-boxes">
           <div class="apply timeline" role="region" aria-label="Summer 2027 timeline">
           <p class="apply-step">Working draft</p>
           <p class="apply-title">Timeline during the summer of 2027</p>
@@ -881,12 +887,12 @@ function renderDirectory(){
             <li>Depending on your schedule, you can adjust your work hours with faculty and lab members.</li>
           </ul>
         </div>
-        </div>
-        <div class="apply" role="region" aria-label="Apply">
+          <div class="apply" role="region" aria-label="Apply">
           <p class="apply-step">Ready to apply?</p>
           <p class="apply-title">Select your top 3 labs</p>
           <p class="apply-note">Browse the ${FACULTY.length} profiles below, then submit your choices in the application form.</p>
           <a class="btn btn-primary apply-btn" href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">Open the application ${ICON_EXT}</a>
+        </div>
         </div>
       </div>
     </div></header>
