@@ -35,6 +35,14 @@
   header.site p.lede a:hover{color:#fff}
   .hero{display:flex;justify-content:space-between;align-items:flex-start;gap:56px;position:relative;z-index:1}
   .hero-text{flex:1 1 auto;min-width:0}
+  .apply.timeline{margin-top:28px;max-width:640px}
+  .timeline-list{columns:2;column-gap:32px}
+  .timeline-list li{break-inside:avoid}
+  .timeline-list{margin:0;padding-left:18px;color:#d9e2ef;font-size:14.5px;line-height:1.5}
+  .timeline-list li{margin-bottom:8px}
+  .timeline-list li:last-child{margin-bottom:0}
+  .timeline-list strong{color:#fff;font-weight:600}
+  .timeline-list li::marker{color:#f3c98c}
   .apply{flex:0 0 300px;margin-top:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
     border-radius:var(--radius);padding:24px 24px 26px;backdrop-filter:blur(4px)}
   .apply-step{margin:0 0 4px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#f3c98c;font-weight:600}
@@ -43,7 +51,9 @@
   .apply-btn{width:100%;justify-content:center}
   @media (max-width:900px){
     .hero{flex-direction:column;gap:28px}
-    .apply{flex-basis:auto;width:100%;max-width:520px}
+    .apply{flex-basis:auto;width:100%;max-width:560px}
+    .timeline-list{columns:1}
+    .apply.timeline{max-width:560px}
   }
 
   /* Toolbar */
@@ -860,7 +870,17 @@ function renderDirectory(){
         <div class="hero-text">
           <p class="eyebrow">Keck–EnCorps Summer Research Experience</p>
           <h1>Meet the faculty hosting teachers in their labs</h1>
-          <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. Respond to <a href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">this application form</a> to select your top 3 choices. If needed, you can also <a href="${esc(DOWNLOAD_URL)}" target="_blank" rel="noopener">download the faculty profile information</a> to your computer.</p>
+          <p class="lede">Thank you for your interest in our summer program. Please browse UCLA faculty interested in hosting STEM teachers in their lab through the Keck–EnCorps Summer Research Experience. If needed, you can also <a href="${esc(DOWNLOAD_URL)}" target="_blank" rel="noopener">download the faculty profile information</a> to your computer.</p>
+          <div class="apply timeline" role="region" aria-label="Summer 2027 timeline">
+          <p class="apply-step">Working draft</p>
+          <p class="apply-title">Timeline during the summer of 2027</p>
+          <ul class="timeline-list">
+            <li>You will work with the lab members for <strong>8 weeks, 20 hours per week</strong></li>
+            <li><strong>On-site work</strong> at a laboratory you will be assigned to on <strong>Tuesdays and Wednesdays</strong></li>
+            <li><strong>Thursdays</strong> will be professional development days. The first workshop is about science communication.</li>
+            <li>Depending on your schedule, you can adjust your work hours with faculty and lab members.</li>
+          </ul>
+        </div>
         </div>
         <div class="apply" role="region" aria-label="Apply">
           <p class="apply-step">Ready to apply?</p>
