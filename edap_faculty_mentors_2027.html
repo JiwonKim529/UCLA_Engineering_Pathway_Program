@@ -323,7 +323,7 @@ function renderHome(){
               ${f.labUrl ? `<a class="lablink" href="${esc(f.labUrl)}" target="_blank" rel="noopener">Lab website: ${esc(host(f.labUrl))} ${ICON_EXT}</a>` : ''}
               <p class="summary">${esc(f.project)}</p>
               <div class="card-foot">
-                <span class="pill">Hosting ${esc(internsLabel(f.interns))}</span>
+                <span></span>
                 <span class="more" aria-hidden="true">View project →</span>
               </div>
             </article>`).join('')}
@@ -360,7 +360,6 @@ function renderProfile(f){
           <div class="panel">
             <h4>At a glance</h4>
             <dl>
-              <dt>Interns hosted</dt><dd>${esc(internsLabel(f.interns))}</dd>
               <dt>Institution</dt><dd>${esc(f.institution)}</dd>
               <dt>Department</dt><dd>${esc(f.department)}</dd>
               ${f.disciplines ? `<dt>Disciplines</dt><dd>${esc(f.disciplines)}</dd>` : ''}
