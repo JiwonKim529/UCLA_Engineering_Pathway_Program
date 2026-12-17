@@ -342,8 +342,7 @@ function renderProfile(f){
       <h1>${esc(f.name)}</h1>
       ${metaLine(f)}
       <div class="actions">
-        ${applyBtn('Open the application')}
-        ${f.labUrl ? `<a class="btn btn-ghost" href="${esc(f.labUrl)}" target="_blank" rel="noopener">Visit lab website ${ICON_EXT}</a>` : ''}
+        ${f.labUrl ? `<a class="btn btn-primary" href="${esc(f.labUrl)}" target="_blank" rel="noopener">Visit lab website ${ICON_EXT}</a>` : ''}
         ${f.email ? `<a class="btn btn-ghost" href="mailto:${esc(f.email)}">${ICON_MAIL} ${esc(f.email)}</a>` : ''}
       </div>
     </div></header>
