@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDAP University Summer Internships 2027 · UCLA Faculty Mentors</title>
+<meta name="description" content="Meet the UCLA engineering faculty mentoring EDAP community college interns in summer 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c2230; --ink-2:#4a5263; --ink-3:#6f7788;
+    --paper:#f3f7fb; --card:#ffffff; --line:#d6e2ee;
+    --navy:#005587; --blue:#2774AE; --gold:#FFD100; --gold-2:#FFE800; --light:#8BB8E8; --tint:#e3eefa;
+    --radius:14px; --shadow:0 1px 2px rgba(28,34,48,.06),0 4px 14px rgba(28,34,48,.06);
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:var(--blue)}
+  a:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* Header */
+  header.site{background:var(--navy);color:#fff;padding:44px 0 92px;position:relative;overflow:hidden}
+  header.site::after{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(39,116,174,.85),rgba(39,116,174,0) 70%)}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 10px}
+  header.site h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.4vw,46px);line-height:1.12;margin:0 0 14px}
+  header.site p.lede{margin:0;color:#fff;font-size:17px;max-width:680px}
+  .hero{display:flex;justify-content:space-between;align-items:flex-start;gap:48px;position:relative;z-index:1}
+  .hero-text{flex:1 1 auto;min-width:0}
+  .apply{flex:0 0 310px;margin-top:6px;background:rgba(255,255,255,.08);border:1px solid rgba(139,184,232,.55);
+    border-radius:var(--radius);padding:24px 24px 26px}
+  .apply-step{margin:0 0 4px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .apply-title{margin:0 0 8px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.2;color:#fff}
+  .apply-note{margin:0 0 18px;font-size:14.5px;color:#fff;line-height:1.5}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+  .btn-primary{background:var(--gold);color:var(--navy)}
+  .btn-primary:hover{background:var(--gold-2)}
+  .btn-ghost{border:1px solid var(--light);color:#fff}
+  .btn-ghost:hover{background:rgba(139,184,232,.2)}
+  .apply .btn{width:100%;justify-content:center}
+  .btn-apply{flex-direction:column;gap:1px;line-height:1.25;text-align:center}
+  .btn-apply .btn-label{display:inline-flex;align-items:center;gap:8px}
+  .btn-apply .btn-note{font-size:12.5px;font-weight:500;opacity:.85}
+  .btn-apply.is-pending{cursor:default}
+  .tbd{display:block;font-style:normal;font-size:13px;font-weight:600;color:var(--blue);margin:2px 0 2px}
+  .side dd .tbd{font-weight:500;color:var(--ink-3);margin:0}
+
+  /* Key facts strip */
+  .facts{margin-top:-56px;position:relative;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr)}
+  .fact{padding:20px 22px;border-left:1px solid var(--line)}
+  .fact:first-child{border-left:0}
+  .fact b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--navy);line-height:1.2}
+  .fact span{font-size:14px;color:var(--ink-2)}
+
+  /* Info sections */
+  section.block{margin:44px 0 0}
+  .block h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 6px;color:var(--ink)}
+  .block .sub{margin:0 0 20px;color:var(--ink-2);max-width:760px}
+  .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .panel h3{margin:0 0 10px;font-family:var(--serif);font-weight:600;font-size:19px;color:var(--navy)}
+  .panel ul{margin:0;padding-left:18px}
+  .panel li{margin-bottom:8px;font-size:15px;color:var(--ink-2)}
+  .panel li:last-child{margin-bottom:0}
+  .panel li::marker{color:var(--blue)}
+  .panel li strong{color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .chip{background:var(--tint);color:var(--navy);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+
+  /* Faculty grid */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:0 0 56px}
+  .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 24px 18px;
+    display:flex;flex-direction:column;gap:10px;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+  .card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--light)}
+  .card h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.25;margin:0}
+  .card h3 a{color:var(--ink);text-decoration:none}
+  .card h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+  .meta{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.45}
+  .meta .disc{display:block;color:var(--ink-3)}
+  .summary{margin:2px 0 0;color:var(--ink-2);font-size:15px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .card-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+  .pill{display:inline-block;background:var(--tint);color:var(--navy);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+  .more{color:var(--blue);font-weight:600;white-space:nowrap}
+
+  /* Profile */
+  .back{display:inline-flex;align-items:center;gap:8px;color:var(--light);text-decoration:none;font-size:15px;margin-bottom:22px}
+  .back:hover{color:#fff}
+  .profile-head .meta{color:#fff;font-size:17px}
+  .profile-head .meta .disc{color:var(--light)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .profile-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin:-56px 0 64px;position:relative;z-index:2}
+  .answers{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:8px 32px}
+  .answer{padding:24px 0;border-bottom:1px solid var(--line)}
+  .answer:last-child{border-bottom:0}
+  .answer h3{font-family:var(--serif);font-weight:600;font-size:20px;margin:0 0 4px;color:var(--navy)}
+  .answer .q{margin:0 0 10px;font-size:13.5px;color:var(--ink-3);font-style:italic}
+  .answer p{margin:0}
+  .side{display:flex;flex-direction:column;gap:20px;align-self:start;position:sticky;top:20px}
+  .side .panel{box-shadow:var(--shadow)}
+  .side h4{margin:0 0 10px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+  .side dl{margin:0}
+  .side dt{font-size:13px;color:var(--ink-3)}
+  .side dd{margin:0 0 12px;font-weight:600;color:var(--ink)}
+  .side dd:last-child{margin-bottom:0}
+  .side .apply-mini{background:var(--navy);border-color:var(--navy);color:#fff}
+  .side .apply-mini h4{color:var(--gold)}
+  .side .apply-mini p{margin:0 0 14px;font-size:14.5px}
+  .side .apply-mini .btn{width:100%;justify-content:center}
+
+  footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--ink-3);font-size:13.5px}
+
+  @media (max-width:900px){
+    .hero{flex-direction:column;gap:28px}
+    .apply{flex-basis:auto;width:100%;max-width:560px}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .fact:nth-child(3){border-left:0}
+    .fact:nth-child(n+3){border-top:1px solid var(--line)}
+    .info-grid{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr}
+    .profile-body{grid-template-columns:1fr}
+    .side{position:static}
+    .answers{padding:4px 22px}
+  }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<footer><div class="wrap">Engineering Degree Apprenticeship Pathway (EDAP) · University summer internships, in partnership with Growth Sector. Project descriptions are provided by faculty mentors.</div></footer>
+
+<script>
+/* =====================================================================
+   APPLICATION LINK
+   Replace PASTE_APPLICATION_URL_HERE with your application link,
+   keeping the quotes. It is used by every "Apply" button on the site.
+   ===================================================================== */
+const APPLICATION_URL = "PASTE_APPLICATION_URL_HERE";
+
+/* Note shown inside each application button. When the link is live,
+   change this to "" (empty quotes) to remove the note. */
+const APPLICATION_NOTE = "(Link will be added soon)";
+
+/* =====================================================================
+   FACULTY DATA
+   To add a professor's title, fill in the empty quotes, e.g.
+       "title": "Associate Professor",
+   Blank fields are hidden on the page.
+   ===================================================================== */
+const FACULTY = [
+  {
+    "id": "fabian-rosner",
+    "name": "Fabian Rosner",
+    "title": "",
+    "institution": "UCLA",
+    "department": "Civil and Environmental Engineering",
+    "disciplines": "Chemical Engineering, Environmental Engineering, Materials Science",
+    "email": "fabianrosner@ucla.edu",
+    "project": "Sustainable Technologies: Developing new electrochemical processes and chemistry for CO2-free production of steel, critical metals and cement. The student will learn how to work in the lab or conduct process simulations and support cutting edge research activities.",
+    "interns": "2-5",
+    "skills": "The students will learn how to operate lab instruments, conduct analytical activities and learn how to run their own experiments or simulations. This will provide foundational training as a scientist.",
+    "prereqs": "Excellent understanding of physics, chemistry and math. Conservation of energy, conservation of mass, aqueous electrolyte systems, pH, acid/base chemistry, electrical power, current, voltage"
+  },
+  {
+    "id": "sanjay-mohanty",
+    "name": "Sanjay Mohanty",
+    "title": "",
+    "institution": "UCLA",
+    "department": "Civil and Environmental Engineering",
+    "disciplines": "",
+    "email": "mohanty@ucla.edu",
+    "project": "The student will participate in some lab projects that examine pollutants in soil and water and design appropriate remediation methods such as green infrastructure to limit exposure and protect water quality.",
+    "interns": "3+",
+    "skills": "Laboratory skills to analyze water and soil samples for contaminants and conduct data analysis, all of which will lead to coauthorship of a journal article.",
+    "prereqs": "Excel (but it is not really a deal breaker)."
+  },
+  {
+    "id": "sriram-narasimhan",
+    "name": "Sriram Narasimhan",
+    "title": "",
+    "institution": "UCLA",
+    "department": "Civil and Environmental Engineering",
+    "disciplines": "",
+    "email": "snarasim@ucla.edu",
+    "project": "Students will learn basic skills in robotics research, building small sensors, computing devices and experiment with them. They will be guided by PhD students and postdocs.",
+    "interns": "2-4",
+    "skills": "Programming, robotics hardware, design of laboratory models",
+    "prereqs": "CAD, Python and basic electronics experience nice to have, but not necessary"
+  },
+  {
+    "id": "tierra-bills",
+    "name": "Tierra Bills",
+    "title": "",
+    "institution": "UCLA",
+    "department": "Civil and Environmental Engineering",
+    "disciplines": "Transportation",
+    "email": "tsbills@ucla.edu",
+    "project": "In this project, interns will help measure how transit and micromobility systems perform in Los Angeles, using real data such as trip records, schedules and maps. They’ll learn to clean and analyze data, make maps and charts, and compare things like travel times, reliability and access across neighborhoods. The goal is to find where these systems work well and where they fall short, so that cities can boost transportation infrastructure performance for everyone. Not much experience is needed, just curiosity, some basic math background, and a strong willingness to learn.",
+    "interns": "2",
+    "skills": "Students will: (1) learn to find and clean real transportation data (such as transit schedules, ridership, and scooter and bike-share trip records), (2) learn to analyze the data with basic Python or Excel, and (3) learn to make useful maps with GIS tools. They’ll also (4) learn how to read research papers, (5) work with a research team, and (6) learn to present their technical results to a general audience.",
+    "prereqs": "It would be great to have students who are competent in Python and Excel, but I can work with students with limited coding background (and willingness to learn!)"
+  }
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICON_EXT = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v7H3V3h7"/></svg>';
+const ICON_MAIL = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
+const ICON_BACK = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>';
+
+// Application button: shows the note, and stays unclickable until a real link is added
+function applyBtn(label){
+  const live = /^https?:\/\//.test(APPLICATION_URL);
+  const inner = `<span class="btn-label">${label}${live ? ' ' + ICON_EXT : ''}</span>${APPLICATION_NOTE ? `<span class="btn-note">${esc(APPLICATION_NOTE)}</span>` : ''}`;
+  return live
+    ? `<a class="btn btn-primary btn-apply" href="${esc(APPLICATION_URL)}" target="_blank" rel="noopener">${inner}</a>`
+    : `<span class="btn btn-primary btn-apply is-pending" aria-disabled="true">${inner}</span>`;
+}
+const internsLabel = n => `${n} intern${n === '1' ? '' : 's'}`;
+function metaLine(f){
+  const first = [f.title, f.department].filter(Boolean).map(esc).join(' · ');
+  return `<p class="meta">${first}${f.disciplines ? `<span class="disc">${esc(f.disciplines)}</span>` : ''}</p>`;
+}
+
+const SECTIONS = [
+  ['project','The project','A summary of the research project or teaching initiative interns will support.'],
+  ['skills','What you will learn','Specific skills you will learn and what you will deliver by the end of the internship.'],
+  ['prereqs','Helpful preparation','Skills, competencies, or courses that are helpful to have before you start.'],
+];
+
+/* ---------- home page ---------- */
+function renderHome(){
+  document.title = 'EDAP University Summer Internships 2027 · UCLA Faculty Mentors';
+  app.innerHTML = `
+    <header class="site"><div class="wrap">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Engineering Degree Apprenticeship Pathway (EDAP) · Summer 2027</p>
+          <h1>University summer internships with UCLA engineering faculty</h1>
+          <p class="lede">EDAP brings together employers, universities, and community colleges to build the nation's first engineering degree apprenticeship pathway, with paid hands-on learning at each step from community college to transfer, a B.S. in engineering, and employment. This summer, you'll work in a small team on an 8-week, employer-related engineering project supervised by a UCLA faculty member and graduate students. Browse the ${FACULTY.length} faculty mentors below to learn about their projects. More information from faculty will be added soon.</p>
+        </div>
+        <div class="apply" role="region" aria-label="Apply">
+          <p class="apply-step">Ready to apply?</p>
+          <p class="apply-title">Choose your project</p>
+          <p class="apply-note">Read about each faculty mentor's project, then submit your application.</p>
+          ${applyBtn('Open the application')}
+        </div>
+      </div>
+    </div></header>
+    <main class="wrap">
+      <div class="facts" role="list" aria-label="Internship at a glance">
+        <div class="fact" role="listitem"><b>8 weeks</b><em class="tbd">(Specific schedule TBD)</em><span>Summer project supervised by UCLA faculty</span></div>
+        <div class="fact" role="listitem"><b>2–4 interns</b><span>Per team, with faculty and grad student mentors</span></div>
+        <div class="fact" role="listitem"><b>$7,000</b><span>Stipend paid directly to you by Growth Sector</span></div>
+        <div class="fact" role="listitem"><b>Final showcase</b><span>Present your project at a summer poster session</span></div>
+      </div>
+
+      <section class="block" aria-labelledby="about-h">
+        <h2 id="about-h">About the internship</h2>
+        <p class="sub">The university-based summer project is a key part of the EDAP pathway. It gives early-career community college students real engineering experience before they transfer.</p>
+        <div class="info-grid">
+          <div class="panel">
+            <h3>What you'll gain</h3>
+            <ul>
+              <li>Hands-on experience using applied engineering skills</li>
+              <li>Additional skills training</li>
+              <li>Mentoring from faculty and graduate students</li>
+              <li>An introduction to transfer opportunities</li>
+              <li>A final project presentation to showcase your work</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>What your faculty mentor will do</h3>
+            <ul>
+              <li><strong>Assign meaningful work</strong> tied to learning outcomes or industry standards</li>
+              <li><strong>Tell you where and when to meet</strong>, including in-person days and any hybrid schedule</li>
+              <li><strong>Check in weekly</strong> with ongoing support and constructive feedback</li>
+              <li><strong>Ask you to reflect</strong> on what you're learning</li>
+              <li><strong>Provide a letter of recommendation</strong>, if applicable</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Who is selected</h3>
+            <ul>
+              <li>Students from EDAP cohorts at <strong>East Los Angeles College, Los Angeles City College, and LA Mission College</strong></li>
+              <li>Interns have completed a 6-week Summer Bridge program with hands-on engineering projects, plus introductory coursework such as Calculus 1, Intro to Engineering, and Engineering Graphics</li>
+              <li>Growth Sector interviews every candidate, then shares resumes with faculty mentors for an optional pre-screen</li>
+              <li>Mentors keep track of daily attendance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="panel" style="margin-top:20px">
+          <h3>Example project areas</h3>
+          <div class="chips">
+            <span class="chip">Computer-aided design &amp; 3D modeling</span>
+            <span class="chip">Geotechnical, soil &amp; floodplain analysis</span>
+            <span class="chip">Transportation data mining, analysis &amp; privacy</span>
+            <span class="chip">Infrastructure assessments using drones (UAVs)</span>
+            <span class="chip">Pedestrian-friendly &amp; mixed-use roadway design</span>
+            <span class="chip">Lab skills, safety &amp; research methods</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="fac-h">
+        <h2 id="fac-h">Meet the faculty mentors</h2>
+        <p class="sub">Select a mentor to read the full project description, what you'll learn, and how to prepare.</p>
+        <div class="grid">
+          ${FACULTY.map(f => `
+            <article class="card">
+              <h3><a href="#/${f.id}">${esc(f.name)}</a></h3>
+              ${metaLine(f)}
+              <p class="summary">${esc(f.project)}</p>
+              <div class="card-foot">
+                <span class="pill">Hosting ${esc(internsLabel(f.interns))}</span>
+                <span class="more" aria-hidden="true">View project →</span>
+              </div>
+            </article>`).join('')}
+        </div>
+      </section>
+    </main>`;
+}
+
+/* ---------- profile page ---------- */
+function renderProfile(f){
+  document.title = `${f.name} · EDAP Summer 2027 Faculty Mentor`;
+  app.innerHTML = `
+    <header class="site profile-head"><div class="wrap">
+      <a class="back" href="#/">${ICON_BACK} All faculty mentors</a>
+      <p class="eyebrow">Faculty mentor · Summer 2027</p>
+      <h1>${esc(f.name)}</h1>
+      ${metaLine(f)}
+      <div class="actions">
+        ${applyBtn('Open the application')}
+        ${f.email ? `<a class="btn btn-ghost" href="mailto:${esc(f.email)}">${ICON_MAIL} ${esc(f.email)}</a>` : ''}
+      </div>
+    </div></header>
+    <main class="wrap">
+      <div class="profile-body">
+        <article class="answers">
+          ${SECTIONS.filter(([k]) => f[k]).map(([k,h,q]) => `
+            <section class="answer">
+              <h3>${h}</h3>
+              <p class="q">${esc(q)}</p>
+              <p>${esc(f[k])}</p>
+            </section>`).join('')}
+        </article>
+        <aside class="side">
+          <div class="panel">
+            <h4>At a glance</h4>
+            <dl>
+              <dt>Interns hosted</dt><dd>${esc(internsLabel(f.interns))}</dd>
+              <dt>Institution</dt><dd>${esc(f.institution)}</dd>
+              <dt>Department</dt><dd>${esc(f.department)}</dd>
+              ${f.disciplines ? `<dt>Disciplines</dt><dd>${esc(f.disciplines)}</dd>` : ''}
+              <dt>Length</dt><dd>8 weeks, summer 2027<span class="tbd">(Specific schedule TBD)</span></dd>
+            </dl>
+          </div>
+          <div class="panel apply-mini">
+            <h4>Interested?</h4>
+            <p>Submit your application to be considered for this project.</p>
+            ${applyBtn('Apply now')}
+          </div>
+        </aside>
+      </div>
+    </main>`;
+}
+
+const app = document.getElementById('app');
+function route(){
+  const id = location.hash.replace(/^#\/?/, '');
+  const f = FACULTY.find(x => x.id === id);
+  f ? renderProfile(f) : renderHome();
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
